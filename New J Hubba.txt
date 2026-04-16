@@ -1,5 +1,5 @@
--- J Hub Duels v7 | Updated
--- discord.gg/DREJVfxwM
+-- OH DUELS | Updated
+-- https://discord.gg/NsAPVcMqf
 
 local CoreGui = game:GetService("CoreGui")
 local UserInputService = game:GetService("UserInputService")
@@ -18,7 +18,7 @@ local DARK_PURPLE = Color3.fromRGB(80, 20, 120)  -- For subtle variations
 local TEXT_LIGHT = Color3.fromRGB(220, 235, 240)
 
 -- [[ CLEANUP ]] --
-for _, name in ipairs({"CH_DuelHelper","CH_DuelUI_TopPosition","CH_HUD","CH_TpPicker","CH_AutoGrab","CH_Menu","J_Menu"}) do
+for _, name in ipairs({"OH DUELS HELPER","CH_DuelUI_TopPosition","CH_HUD","CH_TpPicker","CH_AutoGrab","CH_Menu","J_Menu"}) do
     if CoreGui:FindFirstChild(name) then CoreGui[name]:Destroy() end
 end
 for _, v in pairs(workspace:GetChildren()) do if v.Name == "RadiusCircle" then v:Destroy() end end
@@ -31,7 +31,7 @@ loopKiller.Parent = CoreGui
 
 local tag = Instance.new("StringValue")
 tag.Name = "JAH_USER"
-tag.Value = "using J Hub Duels"
+tag.Value = "using OH DUELS"
 tag.Parent = LocalPlayer
 
 local HUDScreen = Instance.new("ScreenGui", CoreGui)
@@ -3539,4 +3539,4 @@ UserInputService.InputBegan:Connect(function(input, gameProcessed)
     end
 end)
 
-print("J Hub Duels loaded successfully")
+print("OH DUELS loaded successfully")
